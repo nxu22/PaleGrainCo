@@ -1,5 +1,7 @@
 # Pale Grain — Photography Portfolio
 
+**Live site:** [palegrain.netlify.app](https://palegrain.netlify.app)
+
 A personal photography portfolio and booking site built to showcase film-inspired documentary work across the Canadian landscape, with an integrated portrait session offering.
 
 ## Tech Stack
