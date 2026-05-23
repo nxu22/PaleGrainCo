@@ -1,16 +1,43 @@
-# React + Vite
+# Pale Grain — Photography Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A personal photography portfolio and booking site built to showcase film-inspired documentary work across the Canadian landscape, with an integrated portrait session offering.
 
-Currently, two official plugins are available:
+## Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **React 19** — component-based UI with client-side routing via React Router
+- **Vite 5** — fast development server and production bundler
+- **Tailwind CSS v4** — utility-first styling with custom design tokens
+- **Python + pillow-heif** — batch conversion pipeline for HEIF/RAW camera exports to web-optimized JPG
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Masonry photo gallery with click-to-open lightbox and keyboard navigation
+- Scroll-triggered promotional popup with session-based dismissal
+- Fully responsive — mobile hamburger nav, adaptive grid layouts
+- Intersection Observer scroll-reveal animations throughout
+- Framed photo presentation aesthetic across all pages
+- Integrated portrait session pricing with first-session discount offer
+- Deployed on Netlify with SPA routing via `netlify.toml`
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm install
+npm run dev
+```
+
+## Photo Conversion
+
+To convert new HEIF photos from the `photos/` folder to JPG:
+
+```bash
+python scripts/convert-photos.py
+```
+
+## Deployment
+
+Deployed on Netlify. Every push to `main` triggers an automatic redeploy.
+
+```bash
+npm run build   # builds to /dist
+```
